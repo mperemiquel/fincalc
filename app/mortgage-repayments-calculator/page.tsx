@@ -4,6 +4,7 @@ import { ArrowLeft, BarChart3 } from "lucide-react";
 
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
+import { ModeToggle } from "@/components/mode-toggle";
 import { MortgageCalculator } from "./mortgage-calculator";
 
 export const metadata: Metadata = {
@@ -24,14 +25,17 @@ export default function MortgageRepaymentsCalculatorPage() {
             <span className="text-lg font-semibold tracking-tight">FinCalc</span>
           </Link>
 
-          <Button
-            variant="ghost"
-            nativeButton={false}
-            render={<Link href="/" />}
-          >
-            <ArrowLeft data-icon="inline-start" aria-hidden="true" />
-            Volver al inicio
-          </Button>
+          <div className="flex items-center gap-2">
+            <Button
+              variant="ghost"
+              nativeButton={false}
+              render={<Link href="/" />}
+            >
+              <ArrowLeft data-icon="inline-start" aria-hidden="true" />
+              Volver al inicio
+            </Button>
+            <ModeToggle />
+          </div>
         </div>
       </header>
 

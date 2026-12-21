@@ -1,5 +1,17 @@
 {
-    "$schema": "https://opencode.ai/config.json",
-    "instructions": [],
-    "formatter": true
+  "$schema": "https://opencode.ai/config.json",
+  "instructions": [],
+  "formatter": true,
+  "mcp": {
+    "github": {
+      "type": "remote",
+      "url": "https://api.githubcopilot.com/mcp/",
+      "enabled": true,
+      "oauth": false,
+      "headers": {
+        // Provide token via secure env/secret management; do not commit secrets.
+        "Authorization": "Bearer {env:GITHUB_PAT}",
+      },
+    },
+  },
 }

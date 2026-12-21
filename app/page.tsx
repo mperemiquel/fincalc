@@ -5,6 +5,7 @@ import { ArrowRight, BarChart3, Check, House, TrendingUp } from "lucide-react";
 
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
+import { ModeToggle } from "@/components/mode-toggle";
 import {
   Card,
   CardContent,
@@ -135,6 +136,7 @@ export default function Home() {
               Ver herramientas
               <ArrowRight data-icon="inline-end" aria-hidden="true" />
             </Button>
+            <ModeToggle />
           </nav>
         </div>
       </header>
